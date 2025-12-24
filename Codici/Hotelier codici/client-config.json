@@ -1,0 +1,6 @@
+{
+    "port": 10000,
+    "multicastPort": 5000,
+    "hostname": "127.0.0.1",
+    "multicastAddress": "239.0.0.1"
+}

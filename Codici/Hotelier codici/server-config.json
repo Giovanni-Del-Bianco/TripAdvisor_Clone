@@ -1,0 +1,8 @@
+{
+    "port": 10000,
+    "multicastAddress": "239.0.0.1",
+    "multicastPort": 10000,
+    "rankingUpdateDelay": 5,
+    "maxUtenti": 20
+
+}
